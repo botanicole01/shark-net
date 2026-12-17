@@ -1,0 +1,98 @@
+header {
+  background-color: #fff;
+}
+
+h1 {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-family:
+    "Georgia",
+    Times New Roman,
+    Times,
+    serif;
+  float: left;
+}
+
+nav {
+  float: right;
+  font-family:
+    "Georgia",
+    Times New Roman,
+    Times,
+    serif;
+  letter-spacing: 0.3em;
+  vertical-align: top;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+a {
+  text-decoration: none;
+  padding: 10px;
+}
+
+a:hover {
+  padding: 10px;
+  background-color: black;
+  color: #999999;
+}
+
+#image0 {
+  width: 1144px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+body {
+  background-image: url("../images/dots-1.jpg");
+}
+
+h2 {
+  font-family:
+    "Georgia",
+    Times New Roman,
+    Times,
+    serif;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin: auto;
+  width: 709px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 22px;
+  margin: auto;
+  margin-bottom: 80px;
+  margin-top: 0;
+  width: 709px;
+}
+
+#image1 {
+  float: right;
+  margin: 50px;
+  margin-bottom: 300px;
+  margin-left: 16px;
+  width: 213px;
+}
+
+footer {
+  background-color: black;
+  color: #999999;
+  font-family:
+    "Georgia",
+    Times New Roman,
+    Times,
+    serif;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-align: center;
+  padding: 20px;
+}
