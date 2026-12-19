@@ -1,0 +1,1 @@
+Place optional self-hosted Font Squirrel fonts here. See README.txt.

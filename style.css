@@ -1,0 +1,222 @@
+@import url("https://fonts.googleapis.com/css2?family=Exo:wght@400;600;900&family=Trade+Winds&display=swap");
+/* Optional self-hosted files from Font Squirrel go in Assets/CSS/. */
+@font-face {
+  font-family: "Trade Winds Local";
+  src: url("Assets/CSS/TradeWinds-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Exo Local";
+  src: url("Assets/CSS/Exo-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Exo Local";
+  src: url("Assets/CSS/Exo-DemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Exo Local";
+  src: url("Assets/CSS/Exo-Black.otf") format("opentype");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aquiline Two";
+  src: url("Assets/CSS/AquilineTwo.ttf") format("truetype");
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  font-size: 100%;
+}
+body {
+  margin: 0;
+  min-width: 280px;
+  background: #083744 url("Assets/Images/background.jpg") center center / cover
+    fixed no-repeat;
+}
+/* The two header text lines cannot physically fit at their full requested sizes in 1.5in.
+   Fluid type scales down to preserve the header height and navigation. */
+header {
+  background: #260339;
+  min-height: 1.5in;
+  padding: 0.3rem 2.5%;
+  overflow: auto;
+}
+header > div {
+  float: left;
+  width: 69%;
+}
+header h1 {
+  margin: 0;
+  color: #e8f6a4;
+  font:
+    400 clamp(2.1rem, 5.15vw, 100pt)/1.04 "Trade Winds Local",
+    "Trade Winds",
+    fantasy;
+  overflow-wrap: anywhere;
+}
+header p {
+  margin: 0.5rem 0 0;
+  color: #e8f6a4;
+  font:
+    900 clamp(0.85rem, 1.6vw, 24pt)/1.18 "Exo Local",
+    "Exo",
+    sans-serif;
+}
+nav {
+  float: right;
+  width: 30%;
+  text-align: right;
+  padding-top: 0.35rem;
+}
+nav a {
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+  padding: 0.28em 0.22em;
+  color: #e8f6a4;
+  background: transparent;
+  text-decoration: none;
+  font:
+    400 clamp(0.95rem, 1.8vw, 36pt)/1.05 "Exo Local",
+    "Exo",
+    sans-serif;
+}
+nav a:hover,
+nav a:focus-visible {
+  color: #260339;
+  background: #e8f6a4;
+  outline-offset: 2px;
+}
+main {
+  width: 75%;
+  max-width: 115rem;
+  margin: 0 auto;
+  min-height: calc(100vh - 1.5in - 80px);
+  padding: 4% 0;
+  overflow: auto;
+}
+article {
+  float: left;
+  width: 48%;
+  padding: 2.5%;
+  background: #022935;
+  border: 12pt solid #bbcd67;
+  color: #6c939f;
+}
+article + article {
+  float: right;
+}
+article h2 {
+  margin: 0 0 0.25em;
+  color: #e8f6a4;
+  font:
+    400 clamp(2rem, 3.5vw, 48pt)/1.16 "Aquiline Two",
+    cursive;
+}
+article h3 {
+  margin: 0 0 0.55em;
+  color: #6c939f;
+  font:
+    400 clamp(2.2rem, 4.1vw, 70pt)/1.1 "Trade Winds Local",
+    "Trade Winds",
+    fantasy;
+  overflow-wrap: break-word;
+}
+
+#dogfish {
+  text-align: right;
+}
+
+#dogfish-caption {
+  text-align: center;
+}
+
+article p {
+  font:
+    600 clamp(1.05rem, 1.65vw, 24pt)/1.5 "Exo Local",
+    "Exo",
+    sans-serif;
+  margin: 0 0 1em;
+}
+article p:last-child {
+  margin-bottom: 0;
+}
+article img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.3rem;
+}
+footer {
+  clear: both;
+  width: 100%;
+  min-height: 80px;
+  background: #280b39;
+  color: #9775aa;
+  text-align: center;
+  font:
+    400 1rem/1.4 "Exo Local",
+    "Exo",
+    sans-serif;
+}
+@media (max-width: 900px) {
+  header > div,
+  nav {
+    float: none;
+    width: 100%;
+    text-align: left;
+  }
+  nav {
+    padding-top: 0.75rem;
+  }
+  main {
+    width: 90%;
+  }
+  article {
+    width: 49%;
+    padding: 3%;
+    border-width: 8px;
+  }
+}
+@media (max-width: 650px) {
+  header {
+    padding: 1rem 5%;
+  }
+  header h1 {
+    font-size: clamp(2.3rem, 10vw, 4rem);
+  }
+  header p {
+    font-size: 1rem;
+  }
+  nav a {
+    font-size: 1.25rem;
+  }
+  main {
+    width: 92%;
+  }
+  article,
+  article + article {
+    float: none;
+    width: 100%;
+    margin-bottom: 1.25rem;
+  }
+  article h3 {
+    font-size: clamp(2.2rem, 9vw, 4rem);
+  }
+  article p {
+    font-size: 1.15rem;
+  }
+  body {
+    background-attachment: scroll;
+  }
+}
